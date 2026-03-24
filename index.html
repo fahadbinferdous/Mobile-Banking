@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payoo</title>
+    <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon">
+
+    <!----------------------------- tailwind+daisy --------------------------------->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!----------------------------- fonts --------------------------------->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+    <!----------------------------- icons --------------------------------->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!----------------------------- style ---------------------------------->
+    <style>
+        *{
+            font-family: "Outfit", sans-serif;
+        }
+    </style>
+  </head>
+  
+  <body class="min-h-screen max-w-md bg-base-200 m-auto">
+    <div class="logo w-[200px] mx-auto pt-32">
+      <img src="assets/Logo-full.png" alt="">
+    </div>
+    <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-xl mx-auto my-10 rounded-2xl">
+      <div class="card-body">
+        <fieldset class="fieldset">
+          <label class="label text-neutral font-bold">Mobile No.</label>
+          <input maxlength="11" minlength="11" type="text" id="mobile-No-Input" class="input rounded-full bg-base-200" placeholder="Enter your 11 digit mobile number" value="01234567890"/>
+          <br>
+          <label class="label text-neutral font-bold">Pin</label>
+          <input maxlength="4" minlength="4" type="password" id="pin-input" class="input rounded-full bg-base-200" placeholder="Enter 4 digit pin"  />
+          <button id="login-btn" class="btn btn-primary mt-4 rounded-full">Login</button>
+        </fieldset>
+      </div>
+      <div class="flex items-center my-4">
+            <div class="flex-grow border-t border-gray-300"></div>
+            <span class="mx-3">OR</span>
+            <div class="flex-grow border-t border-gray-300"></div>
+        </div>
+        
+        <div class="bg-[#F8FAFC] text-center py-5">
+            <p class="text-center text-[#64748B]">Demo Credentials:</p>
+            <p><span class="font-semibold">Mobile No.: </span>01234567890</p>
+            <p><span class="font-semibold">Pin: </span>1234</p>
+        </div>
+    </div>
+
+
+    <script src="script/index.js"></script>
+  </body>
+</html>

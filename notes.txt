@@ -1,0 +1,12 @@
+window.location.assign----------access to another html file with storying history which enables backward to previous html file
+window.location.replace----------access to another html file without storying history which disables backward to previous html file
+daisy UI button contents are by default flex, so to see those one under another such as text under the picture use flex-col
+use .value to get data from html input elements
+but incase of other html elements use innerText to get data
+by default data under those elements are string type, so run mathmatical operation set those data into number type by --------- Number()
+unlike console.log(), alert() function take only one argument, use + operator or (`$`) to combine multiple strings and variables such as alert(cashoutAmount + " is successful"); or alert(`${cashoutAmount} is successful`);
+to show alert in multiline use (`$`) such as alert(`${cashoutAmount} is successful
+                                        from ${agentNumber}
+                                        at ${new Date()}`)
+to freez navigation bar use class='sticky top-0 bg-color z-10'
+use Date() to log time
